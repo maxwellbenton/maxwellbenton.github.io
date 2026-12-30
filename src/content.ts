@@ -9,7 +9,7 @@ export const me = {
   name: "Maxwell Benton",
   title: "Software architect and front-end engineer",
   intro:
-    "I build the checkout that other companies put in their stores. Since 2021 I've worked on Mastercard's Unified Checkout SDK, which processes more than $10 billion a year across 50+ markets for companies including Amazon and AliPay.",
+    "I build the checkout that other companies put in their stores. Since 2021 I've worked on Mastercard's checkout SDKs, used by companies including Amazon, Meta and TikTok. One of them, the Unified Checkout SDK, processes more than $10 billion a year across 50+ markets.",
   location: "East Montpelier, Vermont. Open to remote roles.",
   email: "maxwellbenton@gmail.com",
   linkedin: "https://www.linkedin.com/in/maxwellbenton/",
