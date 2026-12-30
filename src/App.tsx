@@ -1,39 +1,40 @@
-import { useState } from "react";
-import Header from "./components/Header";
-import Experience from "./pages/Experience";
-import Main from "./pages/Main";
-import Projects from "./pages/Projects";
-import { Experiment } from "./types";
+import Experience from "./components/Experience";
+import Gnomes from "./components/Gnomes";
+import Hero from "./components/Hero";
+import Work from "./components/Work";
+import { me } from "./content";
 
-function App() {
-  const [scrolled, setScrolled] = useState(!!window.scrollY);
-  function updateScrolled() {
-    setScrolled(true);
-  }
-
-  const [experiments, setExperiments] = useState<Experiment[]>([]);
-  
-  function addExperiment({ experiment }: { experiment: Experiment }) {
-    setExperiments([...experiments, { ...experiment }]);
-  }
-  
+export default function App() {
   return (
-    <div
-      onScroll={updateScrolled}
-      className={`static h-screen w-screen flex flex-col overflow-y-auto overflow-x-hidden`}
-    >
-      <div className={"static w-screen"}>
-        <Header />
-        <Main scrolled={scrolled} addExperiment={addExperiment} experiments={experiments}/>
-      </div>
-      <div className={"static w-screen bg-slate-200"}>
+    <>
+      <header className="wrap py-5">
+        <nav aria-label="Main" className="-mx-2 flex flex-wrap sm:justify-end">
+          {[
+            ["Work", "#work"],
+            ["Experience", "#experience"],
+            ["LinkedIn", me.linkedin],
+            ["GitHub", me.github],
+          ].map(([label, href]) => (
+            <a key={label} href={href} className="px-2 py-3 font-medium hover:text-line sm:px-3">
+              {label}
+            </a>
+          ))}
+        </nav>
+      </header>
+      <main>
+        <Hero />
+        <Work />
         <Experience />
-      </div>
-      <div className={"static w-screen bg-slate-200"}>
-        <Projects />
-      </div>
-    </div>
+      </main>
+      <footer className="wrap border-t border-gray-200 py-20">
+        <h2 className="section-title">Hiring? Let's talk.</h2>
+        <a href={`mailto:${me.email}`} className="link mt-5 inline-block break-all text-xl sm:text-2xl">
+          {me.email}
+        </a>
+        <div className="mt-14">
+          <Gnomes />
+        </div>
+      </footer>
+    </>
   );
 }
-
-export default App;

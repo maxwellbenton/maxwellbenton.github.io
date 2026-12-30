@@ -1,12 +1,12 @@
 # Maxwell Benton - Portfolio Website
 
-> Personal portfolio showcasing my work as a Technical Lead and Front-End Engineer
+> Personal portfolio showcasing my work as a Software Architect and Front-End Engineer
 
 🌐 **Live Site:** [www.maxwellbenton.com](https://www.maxwellbenton.com)
 
 ## About
 
-This is my personal portfolio website built with modern web technologies to showcase my experience as a Technical Lead and Front-End Engineer. The site features my recent projects, technical skills, and professional background.
+This is my personal portfolio website built with modern web technologies to showcase my experience as a Software Architect and Front-End Engineer. The site features my recent projects, technical skills, and professional background.
 
 ## 🛠️ Tech Stack
 
@@ -28,17 +28,9 @@ This is my personal portfolio website built with modern web technologies to show
 
 ```
 src/
-├── components/          # Reusable UI components
-│   ├── Header/         # Navigation with social links
-│   ├── Skills/         # Technical skills section
-│   └── ...
-├── pages/              # Main page sections
-│   ├── Experience/     # About and skills
-│   ├── Projects/       # Portfolio projects
-│   └── Main/          # Hero section
-├── constants/          # Shared constants and styling
-├── assets/            # Images and static files
-└── types/             # TypeScript type definitions
+├── content.ts     # All of the site's copy
+├── components/    # Hero, Work, Experience, Gnomes
+└── assets/        # Images and resume PDF
 ```
 
 ## 🏃‍♂️ Getting Started
@@ -92,16 +84,9 @@ npm run deploy
 
 ## 🎨 Customization
 
-### Updating Content
-- **Personal info:** Edit `src/constants.ts`
-- **Skills:** Modify `src/components/Skills/index.tsx`
-- **Projects:** Update `src/pages/Projects/index.tsx`
-- **Styling:** Adjust `src/constants/tailwind.ts`
-
-### Adding New Projects
-1. Add project images to `src/assets/`
-2. Update the `Projects` component with new project data
-3. Include impact metrics and technical details
+Edit `src/content.ts` for text, jobs, skills and projects. Replace
+`src/assets/maxwell-benton-resume.pdf` to update the resume. Colors and the
+typeface are in `tailwind.config.js`.
 
 ## 🔧 Configuration
 
@@ -115,12 +100,6 @@ npm run deploy
 - **Code splitting** - Automatic route-based splitting
 - **Asset optimization** - Images and fonts optimized
 - **Bundle analysis** - Use `npm run build` to see bundle size
-
-## 📊 Performance
-
-- **Lighthouse Score:** 90+ across all metrics
-- **Bundle Size:** ~157KB gzipped
-- **Load Time:** <2s on 3G networks
 
 ## 🤝 Contributing
 
