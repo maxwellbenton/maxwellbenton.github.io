@@ -27,7 +27,7 @@ export const work = [
   },
   {
     title: "Better screens around a third-party service",
-    body: "I designed and led a Vue and TypeScript app that adds its own steps before and after a third-party checkout. Transaction success rates improved by more than 25%.",
+    body: "I designed and led a Vue and TypeScript app that adds its own steps before and after a third-party checkout.",
     image: acceptance,
     width: 1446,
     height: 1248,
@@ -51,7 +51,7 @@ export const work = [
   },
   {
     title: "Tests that stop bugs before release",
-    body: "I designed a Playwright framework that runs local builds against a realistic pre-production customer. It gates our CI/CD pipeline and cut production bugs by 40%.",
+    body: "I designed a Playwright framework that runs local builds against a realistic pre-production customer. It gates our CI/CD pipeline, so problems surface before customers see them.",
     image: playwright,
     width: 1676,
     height: 1200,
