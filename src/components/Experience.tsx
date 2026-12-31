@@ -33,9 +33,17 @@ export default function Experience() {
           making things. When I'm not at a keyboard I'm planting fruit trees.
         </p>
         <div className="mt-10 grid gap-10 md:grid-cols-3">
-          {sideProjects.map(({ title, body }) => (
+          {sideProjects.map(({ title, body, url }) => (
             <div key={title}>
-              <h3 className="text-xl font-semibold">{title}</h3>
+              <h3 className="text-xl font-semibold">
+                {url ? (
+                  <a href={url} className="link">
+                    {title}
+                  </a>
+                ) : (
+                  title
+                )}
+              </h3>
               <p className="mt-2 leading-relaxed text-quiet">{body}</p>
             </div>
           ))}

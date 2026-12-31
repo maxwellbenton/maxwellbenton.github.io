@@ -93,14 +93,15 @@ export const skills = [
   ["Testing and delivery", "Playwright, Vitest, Jest, Cypress, CI/CD, Docker, AWS, Splunk"],
 ];
 
-export const sideProjects = [
+export const sideProjects: { title: string; body: string; url?: string }[] = [
+  {
+    title: "Fridge Log",
+    body: "Logs groceries as you pass them in front of your phone's camera, then shows what to use first. Recognition runs on the phone.",
+    url: "https://maxwellbenton.github.io/fridge-log/",
+  },
   {
     title: "Garden mapper",
     body: "Turns garden footage into a top-down map, with depth and plant detection models running entirely in the browser.",
-  },
-  {
-    title: "Last Signal",
-    body: "A post-apocalyptic browser game whose characters talk using Chrome's on-device language model.",
   },
   {
     title: "GougeGauge",
